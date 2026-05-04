@@ -1,0 +1,16 @@
+# Obsidian internal files
+.obsidian/workspace*
+.obsidian/cache*
+.obsidian/graph.json
+.obsidian/hub*
+
+# Optional: exclude plugins (recommended if sharing)
+.obsidian/plugins/
+
+# OS junk
+.DS_Store
+
+# Logs
+*.log
+
+
